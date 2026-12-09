@@ -69,7 +69,7 @@ in
     # jetbrains.pycharm
     # jetbrains.goland
     kdePackages.kate
-    gittyup
+    # gittyup
     sqlitebrowser
     textpieces
 
@@ -105,7 +105,6 @@ in
     hunspellDicts.de_DE
     hunspellDicts.en_US
     freeplane
-    geogebra6
     speedcrunch
     kdePackages.kalgebra
     kdePackages.kcalc
