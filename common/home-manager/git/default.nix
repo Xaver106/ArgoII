@@ -17,9 +17,14 @@ in
 
     programs.git = {
       enable = true;
-      settings.user = {
-        name = "Xaver106";
-        email = "xaver106@posteo.de";
+      settings = {
+        init = {
+          defaultBranch = "main";
+        };
+        user = {
+          name = "Xaver106";
+          email = "xaver106@posteo.de";
+        };
       };
       signing = {
         key = "C6FA3738B20EAC2D7CCF68DA545F10AE238F7DBD";
