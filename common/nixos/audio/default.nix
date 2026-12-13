@@ -10,6 +10,7 @@ let
   cfg = config.common.audio;
 in
 {
+  imports = [ ./airplay.nix ];
 
   options.common.audio = {
     enable = mkEnableOption "audio";
@@ -30,5 +31,19 @@ in
       easyeffects # Audio effects for PipeWire applications
     ];
 
+    common.audio.airplay.enable = mkDefault true;
+
+    services.pipewire.extraConfig.pipewire-pulse."90-plasma-passive-meters" = {
+      "stream.rules" = [
+        {
+          matches = [
+            { "media.name" = "PlasmaPA-VolumeMeter"; }
+          ];
+          actions.update-props = {
+            "node.passive" = true;
+          };
+        }
+      ];
+    };
   };
 }
