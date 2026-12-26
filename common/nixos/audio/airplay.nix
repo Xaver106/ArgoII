@@ -36,7 +36,7 @@ in
                     matches = [ { "raop.ip" = "~.*"; } ];
                     actions.create-stream."stream.props" = {
                       "node.param.Props" =
-                        "{ mute = true, channelVolumes = [ 0.027 0.027 ] }";
+                        "{ mute = true }";
                     };
                   }
                 ];
