@@ -16,7 +16,17 @@ in
   };
 
   config = mkIf cfg.enable {
-    services.printing.enable = true; # Enable CUPS to print documents.
+    services.printing = {
+      enable = true;
+      drivers = with pkgs; [
+        cups-filters
+        cups-browsed
+        gutenprint
+        gutenprintBin
+        cnijfilter2
+      ];
+    };
+    services.ipp-usb.enable = true;
     services.avahi = {
       # Auto detect Network printers
       enable = true;
