@@ -84,6 +84,7 @@ in
     # === Devenv ===
     programs.devenv = {
       enable = true;
+      package = pkgs.stable.devenv; # https://github.com/NixOS/nixpkgs/issues/606560
     };
 
     # === Direnv ===

@@ -20,7 +20,7 @@ in
     rink # Unit-aware calculator with currency support
 
     # File Managers
-    ranger # Vim-like file manager
+    stable.ranger # Vim-like file manager
     lf # Terminal file manager written in Go and heavily inspired by ranger
 
     # Shell Utilities
@@ -59,7 +59,7 @@ in
     element-desktop
     vesktop
     mumble
-    teamspeak6-client
+    # teamspeak6-client
     thunderbird
 
     # Development
@@ -100,10 +100,10 @@ in
     (pkgs.ffmpeg-full.override { withUnfree = false; })
 
     # Productivity
-    libreoffice-qt
-    hunspell
-    hunspellDicts.de_DE
-    hunspellDicts.en_US
+    stable.libreoffice-qt
+    stable.hunspell
+    stable.hunspellDicts.de_DE
+    stable.hunspellDicts.en_US
     freeplane
     speedcrunch
     kdePackages.kalgebra
@@ -123,7 +123,7 @@ in
     kdePackages.kleopatra
 
     # 3D Printing
-    prusa-slicer
+    stable.prusa-slicer
     freecad
     blender
 
