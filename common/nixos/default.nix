@@ -4,6 +4,7 @@
   inputs,
   lib,
   customLib,
+  self,
   ...
 }:
 let
@@ -54,6 +55,9 @@ in
       yubikey.enable = mkDefault (!hostSpec.headless);
       zsa.enable = mkDefault (!hostSpec.headless);
     };
+
+    hardware.i2c.enable = mkDefault (!hostSpec.headless);
+    environment.systemPackages = lib.optional (!hostSpec.headless) self.packages.${pkgs.stdenv.hostPlatform.system}.display-pilot-2;
 
     services = {
       flatpak.enable = mkDefault (!hostSpec.headless); # Enables Flatpak

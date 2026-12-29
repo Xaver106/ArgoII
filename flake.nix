@@ -44,7 +44,7 @@
       clan = clan-core.lib.clan {
         inherit self;
         imports = [ ./clan.nix ];
-        specialArgs = { inherit inputs customLib;};
+        specialArgs = { inherit inputs customLib self; };
 
         # Customize nixpkgs
         # pkgsForSystem =
@@ -74,5 +74,12 @@
               packages = [ clan-core.packages.${system}.clan-cli ];
             };
           });
+
+      packages =
+      let
+        pkgs = import nixpkgs { system = "x86_64-linux"; config.allowUnfree = true; };
+      in {
+        "x86_64-linux".display-pilot-2 = pkgs.callPackage ./pkgs/display-pilot-2/package.nix {};
+      };
     };
 }

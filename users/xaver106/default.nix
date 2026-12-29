@@ -25,6 +25,7 @@ in
       "dialout"
       "input"
       "video"
+      "i2c"
     ] ++ optional hostSpec.distractions "wheel";
     /*
       libvirtd: Virtualisation Authentication access
