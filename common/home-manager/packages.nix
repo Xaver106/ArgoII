@@ -112,7 +112,7 @@ in
     ocrmypdf
     tesseract
     qpdf
-    kdePackages.klevernotes
+    joplin-desktop
     handy # Free, open source, offline speech-to-text application
 
     # Security
