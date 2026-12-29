@@ -32,7 +32,8 @@ in
       };
       gamescope = {
         enable = true;
-        capSysNice = true;
+        enableWsi = true;
+        capSysNice = false;
       };
       gamemode.enable = true;
       gpu-screen-recorder.enable = true;
