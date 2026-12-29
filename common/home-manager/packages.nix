@@ -123,7 +123,7 @@ in
     kdePackages.kleopatra
 
     # 3D Printing
-    stable.prusa-slicer
+    prusa-slicer
     freecad
     blender
 
