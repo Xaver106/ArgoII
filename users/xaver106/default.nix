@@ -26,6 +26,7 @@ in
       "input"
       "video"
       "i2c"
+      "gamemode"
     ] ++ optional hostSpec.distractions "wheel";
     /*
       libvirtd: Virtualisation Authentication access
@@ -34,6 +35,8 @@ in
       dialout: Full and direct access to serial ports
       input: Allows access to input devices
       video: Allows access to video devices
+      i2c: Allows access to DDC commands via i2c (required by Display Pilot 2)
+      gamemode: needed to allow setting some performance settings with gamemoderun
     */
   };
 
