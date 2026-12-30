@@ -72,12 +72,6 @@ in
     nixPath = [ "nixpkgs=${inputs.nixpkgs}" ];
     registry = {
       self.flake = inputs.self;
-      nixpkgs.to = {
-        owner = "NixOS";
-        repo = "nixpkgs";
-        rev = inputs.nixpkgs.rev;
-        type = "github";
-      };
     };
   };
 }
