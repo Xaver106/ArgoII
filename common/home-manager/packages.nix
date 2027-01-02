@@ -70,12 +70,10 @@ in
     # jetbrains.goland
     kdePackages.kate
     # gittyup
-    sqlitebrowser
     textpieces
 
     # Internet
     tor-browser
-    filezilla
     localsend
     nextcloud-client
     rymdport
@@ -86,17 +84,10 @@ in
     mpv
     haruna
     vlc
-    mkvtoolnix
-    losslesscut-bin
-    # audacity # NOTE: Currently broken: https://github.com/NixOS/nixpkgs/pull/577022
-    # inkscape
-    gimp
     qimgv
     switcheroo
     curtail
     converseen
-    kdePackages.k3b # Full-featured CD/DVD/Blu-ray burning and ripping application
-    stable.soundconverter # Leading audio file converter for the GNOME Desktop
     (pkgs.ffmpeg-full.override { withUnfree = false; })
 
     # Productivity
@@ -113,7 +104,6 @@ in
     tesseract
     qpdf
     joplin-desktop
-    handy # Free, open source, offline speech-to-text application
 
     # Security
     cryptomator
@@ -125,11 +115,6 @@ in
     # 3D Printing
     prusa-slicer
     freecad
-    blender
-
-    # ReMarkable
-    rmview
-    remarkable-mouse
 
     # === Development ===
 
@@ -157,4 +142,24 @@ in
   ] ++ optionals homeSpec.distractions [
     
   ];
+
+  programs.deferredApps = {
+    enable = true;
+    cli.enable = true;
+    packages = with pkgs; [
+      # Media
+      inkscape
+      blender
+      audacity
+      gimp
+      mkvtoolnix
+      losslesscut-bin
+      kdePackages.k3b # Full-featured CD/DVD/Blu-ray burning and ripping application
+      stable.soundconverter # Leading audio file converter for the GNOME Desktop
+
+      # Misc
+      filezilla
+      sqlitebrowser
+    ];
+  };
 }

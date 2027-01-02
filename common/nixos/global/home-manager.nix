@@ -20,6 +20,7 @@ with lib;
     backupFileExtension = "hm-bak";
     sharedModules = [
       inputs.catppuccin.homeModules.catppuccin
+      inputs.deferred-apps.homeManagerModules.default
       ../../home-manager
     ];
 
