@@ -19,6 +19,8 @@
     distractions = true;
   };
 
+  boot.kernel.sysctl."kernel.sysrq" = 1;
+
   nix = {
     # Limit builds from hogging all recources
     daemonCPUSchedPolicy = "idle";
